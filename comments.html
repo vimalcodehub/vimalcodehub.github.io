@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <title>Your Comments | Vimal Ramu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d0f1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211%22 fill=%22none%22 stroke=%22%231f2de6%22 stroke-width=%226%22 stroke-dasharray=%2252 100%22 transform=%22rotate(-45 16 16)%22/%3E%3C/svg%3E">
+  <meta property="og:title" content="Your Comments | Vimal Ramu">
+  <meta property="og:description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <!-- Page transition panels -->
+  <div class="pt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b>Vimal<span class="gradient-text" >Ramu</span></b></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="logo">Vimal<span>Ramu</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">My Biodata</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+        <li><a href="video.html">My Video</a></li>
+        <li><a href="comments.html" class="active">Your Comments</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" type="button" aria-label="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head" id="main">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container">
+      <h1 data-split>Your <span class="gradient-text">Comments</span></h1>
+      <p>I'd love to hear what you think of my page. Leave a comment, or get in touch through any of the links below.</p>
+    </div>
+  </header>
+
+  <section style="padding-top: 10px;">
+    <div class="container grid grid-2 contact-layout" style="align-items: start;">
+      <!-- Comment form -->
+      <form id="comment-form" class="card reveal" novalidate>
+        <h2 class="section-title" style="font-size: 1.6rem;"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg> Leave a Comment</h2>
+        <div class="form-grid">
+          <div>
+            <label for="name">Name *</label>
+            <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name">
+            <span class="error" id="name-error"></span>
+          </div>
+          <div>
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+            <span class="error" id="email-error"></span>
+          </div>
+          <div class="full">
+            <label for="role">I am a… *</label>
+            <select id="role" name="role">
+              <option value="">-- Please choose --</option>
+              <option>Student</option>
+              <option>Lecturer</option>
+              <option>Recruiter</option>
+              <option>Friend / Family</option>
+              <option>Other</option>
+            </select>
+            <span class="error" id="role-error"></span>
+          </div>
+          <div class="full">
+            <label>Which page did you like most?</label>
+            <div class="radio-row">
+              <label><input type="radio" name="fav" value="Home" checked> Home</label>
+              <label><input type="radio" name="fav" value="Biodata"> Biodata</label>
+              <label><input type="radio" name="fav" value="Portfolio"> Portfolio</label>
+              <label><input type="radio" name="fav" value="Video"> Video</label>
+            </div>
+          </div>
+          <div class="full">
+            <label>Rating *</label>
+            <div class="stars">
+              <input type="radio" id="s5" name="rating" value="5"><label for="s5" title="5 stars">★</label>
+              <input type="radio" id="s4" name="rating" value="4"><label for="s4" title="4 stars">★</label>
+              <input type="radio" id="s3" name="rating" value="3"><label for="s3" title="3 stars">★</label>
+              <input type="radio" id="s2" name="rating" value="2"><label for="s2" title="2 stars">★</label>
+              <input type="radio" id="s1" name="rating" value="1"><label for="s1" title="1 star">★</label>
+            </div>
+            <span class="error" id="rating-error"></span>
+          </div>
+          <div class="full">
+            <label for="message">Comment *</label>
+            <textarea id="message" name="message" maxlength="500" placeholder="Write your comment here…"></textarea>
+            <span class="error" id="message-error"></span>
+            <small style="color: var(--muted);"><span id="char-count">0</span>/500 characters</small>
+          </div>
+          <div class="full" style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <button type="submit" class="btn btn-primary">Submit Comment</button>
+            <button type="reset" class="btn btn-ghost">Clear</button>
+          </div>
+        </div>
+      </form>
+
+      <div>
+        <!-- Contact info -->
+        <div class="card reveal" style="margin-bottom: 28px;">
+          <h2 class="section-title" style="font-size: 1.6rem;"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6"/></svg> Contact Me</h2>
+          <ul class="contact-list">
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 7l9 6 9-6"/></svg> <a href="mailto:Vimalramu3@gmail.com">Vimalramu3@gmail.com</a></li>
+            <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12zM9.5 10a2.5 2.5 0 1 0 5 0a2.5 2.5 0 1 0-5 0"/></svg> Johor, Malaysia</li>
+            <li><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg> <a href="https://github.com/vimalcodehub" target="_blank" rel="noopener">github.com/vimalcodehub</a></li>
+            <li><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg> <a href="https://www.linkedin.com/search/results/people/?keywords=Vimal%20Ramu" target="_blank" rel="noopener">LinkedIn: Vimal Ramu</a></li>
+            <li><svg class="ico ico-fill" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg> <a href="https://www.instagram.com/usrnmevimalwastaken/" target="_blank" rel="noopener">@usrnmevimalwastaken</a></li>
+          </ul>
+        </div>
+
+        <!-- Comments list -->
+        <h2 class="section-title reveal" style="font-size: 1.6rem;"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.9A8 8 0 1 1 21 12z"/></svg> Comments (<span id="comment-count">0</span>)</h2>
+        <div id="comment-list"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" role="status">Thank you! Your comment was posted.</div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="https://github.com/vimalcodehub" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Vimal%20Ramu" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a href="https://www.instagram.com/usrnmevimalwastaken/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+        <a href="mailto:Vimalramu3@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg></a>
+      </div>
+      <p>&copy; <span class="year"></span> Vimal Ramu · Personal Page Development Assignment</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
+</body>
+</html>

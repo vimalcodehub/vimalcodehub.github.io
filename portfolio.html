@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <title>My Portfolio | Vimal Ramu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d0f1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211%22 fill=%22none%22 stroke=%22%231f2de6%22 stroke-width=%226%22 stroke-dasharray=%2252 100%22 transform=%22rotate(-45 16 16)%22/%3E%3C/svg%3E">
+  <meta property="og:title" content="My Portfolio | Vimal Ramu">
+  <meta property="og:description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <!-- Page transition panels -->
+  <div class="pt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b>Vimal<span class="gradient-text" >Ramu</span></b></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="logo">Vimal<span>Ramu</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">My Biodata</a></li>
+        <li><a href="portfolio.html" class="active">My Portfolio</a></li>
+        <li><a href="video.html">My Video</a></li>
+        <li><a href="comments.html">Your Comments</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" type="button" aria-label="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head" id="main">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container">
+      <h1 data-split>My <span class="gradient-text">Portfolio</span></h1>
+      <p>A selection of projects, assignments and personal work. Use the filters to browse by category, and click a project to see more.</p>
+    </div>
+  </header>
+
+  <section style="padding-top: 10px;">
+    <div class="container">
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="design">Design</button>
+        <button class="filter" data-filter="other">Other</button>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card project reveal" data-cat="web" data-detail="This website! A five-page personal portfolio built with HTML, CSS and JavaScript. It has an interactive warping grid, a lanyard ID badge you can drag, a slingshot game that unlocks my interests, a dark and light theme, a responsive layout and a comment form that saves entries in the browser. Press play for a screen recording.">
+          <div class="thumb"><video src="videos/personal-website.mp4" poster="images/personal-website-poster.jpg" muted loop playsinline preload="none" data-hover-play aria-label="Screen recording of this website: the home page with the warping grid, then the slingshot interests game"></video><span class="play-hint" aria-hidden="true">▶ Hover to preview</span></div>
+          <div class="body">
+            <h3>Personal Website</h3>
+            <p>My responsive digital portfolio with animations and interactive features.</p>
+            <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
+            <button class="more">View details →</button>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-cat="design" data-detail="A 39-second 3D product commercial made with my group (Group Ketu&#39;A) for an animation assignment. It features a modelled LUM bottle and can, pouring-liquid shots and fruit, with animated text presenting the drink as energetic, with natural sugar and electrolytes. Press play for the full video with sound.">
+          <div class="thumb"><video src="videos/3d-animated-short.mp4" poster="images/3d-animated-short-poster.jpg" muted loop playsinline preload="none" data-hover-play data-preview-start="6" aria-label="3D commercial for the LUM drink: the bottle and can among fruit"></video><span class="play-hint" aria-hidden="true">▶ Hover to preview</span></div>
+          <div class="body">
+            <h3>3D Animated Short</h3>
+            <p>A 3D animated commercial for the LUM drink, made as a group animation assignment.</p>
+            <div class="chips"><span class="chip">Blender</span><span class="chip">3D Modelling</span><span class="chip">Animation</span><span class="chip">Group Project</span></div>
+            <button class="more">View details →</button>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-cat="other" data-detail="Built for my Realiti Diperkaya (Augmented Reality) course: a mobile AR app that recognises an image target through the phone camera and places an interactive 3D model on it, with buttons to rotate, scale and play its animation.">
+          <div class="thumb"><video src="videos/ar-experience.mp4" poster="images/ar-experience-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Animated 3D farm diorama: a character tends crops beside a hut, a lake and a mountain"></video></div>
+          <div class="body">
+            <h3>AR Experience</h3>
+            <p>An augmented reality app that brings 3D models into the real world through a phone camera.</p>
+            <div class="chips"><span class="chip">Unity</span><span class="chip">Vuforia</span><span class="chip">AR</span></div>
+            <button class="more">View details →</button>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-cat="design" data-detail="Posters and a promo video for Retro Night (&quot;Where Classics Come Alive&quot;), part of the Indian Cultural Fest at UMS. Each committee unit, such as Unit Aktiviti, Unit Keceriaan &amp; Kebersihan and Unit Teknikal, got its own vintage-themed poster with photo frames, film reels and a gramophone, presented together in a scrolling video.">
+          <div class="thumb"><video src="videos/event-poster.mp4" poster="images/event-poster-poster.jpg" muted loop playsinline preload="none" data-hover-play aria-label="Retro Night event posters for each committee unit, scrolling past"></video><span class="play-hint" aria-hidden="true">▶ Hover to preview</span></div>
+          <div class="body">
+            <h3>Event Poster and Video Creation</h3>
+            <p>Posters and a promo video for Retro Night at the Indian Cultural Fest, UMS.</p>
+            <div class="chips"><span class="chip">Photoshop</span><span class="chip">Typography</span><span class="chip">Video Editing</span></div>
+            <button class="more">View details →</button>
+          </div>
+        </article>
+
+        <article class="card project reveal" data-cat="other" data-detail="A 3D runner game I built in C++. You ride a hoverboard as the robot Robo-X and race to the finish line of each stage, dodging obstacles and collecting coins on the way, with power-ups such as a shield bubble, double jump, freeze and a headlamp. The run moves through themed worlds like Deep Night and the Crystal Dimension bonus world, with score, coins, lives and speed shown on screen. Press play for the full gameplay video.">
+          <div class="thumb"><video src="videos/cpp-game.mp4" poster="images/cpp-game-poster.jpg" muted loop playsinline preload="none" data-hover-play data-preview-start="20" aria-label="Gameplay of a 3D runner game: a robot on a hoverboard racing through a neon Crystal Dimension world"></video><span class="play-hint" aria-hidden="true">▶ Hover to preview</span></div>
+          <div class="body">
+            <h3>C++ Game</h3>
+            <p>A 3D runner game with stages, power-ups and themed worlds.</p>
+            <div class="chips"><span class="chip">C++</span><span class="chip">3D Graphics</span><span class="chip">Game Design</span></div>
+            <button class="more">View details →</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Project details popup -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close">×</button>
+      <img src="" alt="">
+      <video controls loop playsinline hidden></video>
+      <h3></h3>
+      <p style="color: var(--muted); margin-top: 8px;"></p>
+    </div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="https://github.com/vimalcodehub" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Vimal%20Ramu" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a href="https://www.instagram.com/usrnmevimalwastaken/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+        <a href="mailto:Vimalramu3@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg></a>
+      </div>
+      <p>&copy; <span class="year"></span> Vimal Ramu · Personal Page Development Assignment</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
+</body>
+</html>

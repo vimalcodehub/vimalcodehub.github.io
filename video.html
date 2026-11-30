@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <title>My Video | Vimal Ramu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d0f1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211%22 fill=%22none%22 stroke=%22%231f2de6%22 stroke-width=%226%22 stroke-dasharray=%2252 100%22 transform=%22rotate(-45 16 16)%22/%3E%3C/svg%3E">
+  <meta property="og:title" content="My Video | Vimal Ramu">
+  <meta property="og:description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <!-- Page transition panels -->
+  <div class="pt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b>Vimal<span class="gradient-text" >Ramu</span></b></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="logo">Vimal<span>Ramu</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">My Biodata</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+        <li><a href="video.html" class="active">My Video</a></li>
+        <li><a href="comments.html">Your Comments</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" type="button" aria-label="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-head" id="main">
+    <div class="blob b1"></div><div class="blob b2"></div>
+    <div class="container">
+      <h1 data-split>My <span class="gradient-text">Video</span></h1>
+      <p>A short video introduction: who I am, what I study and what I hope to achieve.</p>
+    </div>
+  </header>
+
+  <section style="padding-top: 10px;">
+    <div class="container" style="max-width: 900px;">
+      <div class="video-frame reveal">
+        <video controls playsinline preload="metadata" poster="images/intro-poster.jpg" data-local>
+          <source src="videos/intro.mp4" type="video/mp4">
+          Your browser does not support the HTML5 video tag.
+        </video>
+      </div>
+      <p id="video-hint" class="card" style="margin-top: 16px; color: var(--accent-3);" hidden>
+        Video file not found yet. Add your video as <code>videos/intro.mp4</code> to play it here.
+      </p>
+
+      <div class="video-meta reveal">
+        <h2 class="section-title" style="font-size: 1.7rem;">Introducing <span class="gradient-text">Vimal Ramu</span></h2>
+        <p>In this 40-second video I introduce myself: from my hometown of Gelang Patah, Johor, all the way to Universiti Malaysia Sabah Kampus Antarabangsa Labuan (UMSKAL), 1,360 km from home. I talk about starting with zero IT background, the projects I've made since, and what I want to learn next in multimedia. I filmed and edited it myself, with background removal, animated maps and captions.</p>
+      </div>
+
+      <div class="grid grid-3" style="margin-top: 40px;">
+        <div class="card reveal"><span class="icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5 11a7 7 0 0 0 14 0M12 18v4M8.5 22h7"/></svg></span><h3>Home to Labuan</h3><p>From a small town in Johor to studying 1,360 km away at UMS Labuan.</p></div>
+        <div class="card reveal"><span class="icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>My Work</h3><p>My LUM 3D ad, AR experience and Retro Night event poster and video.</p></div>
+        <div class="card reveal"><span class="icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span><h3>My Goals</h3><p>Third year at FKI, and excited to learn even more about multimedia.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="https://github.com/vimalcodehub" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Vimal%20Ramu" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a href="https://www.instagram.com/usrnmevimalwastaken/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+        <a href="mailto:Vimalramu3@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg></a>
+      </div>
+      <p>&copy; <span class="year"></span> Vimal Ramu · Personal Page Development Assignment</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
+</body>
+</html>
