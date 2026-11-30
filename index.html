@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <title>Home | Vimal Ramu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0d0f1a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2211%22 fill=%22none%22 stroke=%22%231f2de6%22 stroke-width=%226%22 stroke-dasharray=%2252 100%22 transform=%22rotate(-45 16 16)%22/%3E%3C/svg%3E">
+  <meta property="og:title" content="Home | Vimal Ramu">
+  <meta property="og:description" content="Personal portfolio of Vimal Ramu – student, web developer and multimedia creator.">
+  <meta property="og:image" content="images/profile.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>document.documentElement.classList.add("js");try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch(e){document.documentElement.dataset.theme="dark"}</script>
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body>
+  <!-- Page transition panels -->
+  <div class="pt" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><b>Vimal<span class="gradient-text" >Ramu</span></b></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Navigation ===== -->
+  <nav class="nav">
+    <div class="container">
+      <a href="index.html" class="logo">Vimal<span>Ramu</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="biodata.html">My Biodata</a></li>
+        <li><a href="portfolio.html">My Portfolio</a></li>
+        <li><a href="video.html">My Video</a></li>
+        <li><a href="comments.html">Your Comments</a></li>
+      </ul>
+      <div class="nav-tools">
+        <button class="theme-btn" type="button" aria-label="Switch to light theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg></button>
+        <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero with animated particle canvas ===== -->
+  <header class="hero" id="main">
+    <canvas id="warp-grid" aria-hidden="true"></canvas>
+    <div class="container">
+      <div>
+        <span class="hello">Hello there</span>
+        <h1 data-split>I'm <span class="gradient-text">Vimal Ramu</span></h1>
+        <div class="typing">I am a <span class="word" data-words='["Multimedia Student","Web Developer","Creative Designer","Lifelong Learner"]'></span><span class="cursor"></span></div>
+        <p class="lead">A Third Year Multimedia Technology student at Universiti Malaysia Sabah Kampus Antarabangsa Labuan, passionate about building websites, 3D animation that look good and feel great to use.</p>
+        <div class="actions">
+          <a href="portfolio.html" class="btn btn-primary">View My Work</a>
+          <a href="comments.html" class="btn btn-ghost">Leave a Comment</a>
+        </div>
+        <span class="hint"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0v6a6 6 0 0 1-12 0zM12 6.5V10"/></svg> Move your mouse over the grid or Tap the grid to see what happpens.</span>
+      </div>
+      <div class="avatar-wrap lanyard">
+        <svg class="strap" aria-hidden="true">
+          <defs>
+            <linearGradient id="strap-fade" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
+            <mask id="strap-mask" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="6000" height="6000"><rect id="strap-mask-rect" width="100%" height="100%" fill="url(#strap-fade)"/></mask>
+          </defs>
+          <g mask="url(#strap-mask)">
+            <path class="strap-shadow" d=""/>
+            <path class="strap-band" d=""/>
+            <path class="strap-stitch" d=""/>
+            <path id="strap-path" class="strap-core" d=""/>
+            <path class="strap-sheen" d=""/>
+            <text class="strap-text"><textPath href="#strap-path" startOffset="0">VIMAL RAMU · UMSKAL · MULTIMEDIA · VIMAL RAMU · UMSKAL · MULTIMEDIA · VIMAL RAMU · UMSKAL · MULTIMEDIA ·</textPath></text>
+          </g>
+        </svg>
+        <div class="badge">
+          <svg class="hook" viewBox="0 0 40 60" aria-hidden="true">
+            <defs>
+              <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d96aa"/><stop offset=".45" stop-color="#f4f6fb"/><stop offset="1" stop-color="#7c8599"/></linearGradient>
+            </defs>
+            <rect x="11" y="0" width="18" height="15" rx="3" fill="url(#metal)"/>
+            <rect x="11" y="5" width="18" height="2" fill="rgba(0,0,0,.18)"/>
+            <rect x="17" y="14" width="6" height="8" rx="1.5" fill="url(#metal)"/>
+            <ellipse cx="20" cy="38" rx="10" ry="14" fill="none" stroke="url(#metal)" stroke-width="3.6"/>
+          </svg>
+          <div class="photo"><img src="images/profile-badge.jpg" alt="Profile picture of Vimal Ramu" draggable="false"></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Scroll-velocity marquee ===== -->
+  <div class="marquee-wrap" aria-hidden="true"><div class="marquee">
+    <div class="marquee-track">
+      <span>Web Designing <em>✦</em> Video Editing <em>✦</em> Graphic Designing <em>✦</em> 3D Animation <em>✦</em> Game Designing <em>✦</em> Cybersecurity <em>✦</em></span>
+      <span>Web Designing <em>✦</em> Video Editing <em>✦</em> Graphic Designing <em>✦</em> 3D Animation <em>✦</em> Game Designing <em>✦</em> Cybersecurity <em>✦</em></span>
+    </div>
+  </div></div>
+
+  <!-- ===== Introduction ===== -->
+  <section id="about">
+    <div class="container intro reveal">
+      <img class="about-photo" src="images/about.webp" alt="Vimal Ramu in a black suit and white shirt" width="853" height="1280">
+      <div>
+        <h2 class="section-title">A little <span class="gradient-text">about me</span></h2>
+        <p>Hi! I'm Vimal Ramu, a student who enjoys turning ideas into interactive experiences on the web. I started coding out of curiosity and quickly fell in love with the mix of logic and creativity it allows.</p>
+        <p>When I'm not in class, you'll find me experimenting with new design trends, editing videos, or picking up a new skill online. My goal is to become a front-end developer who builds accessible, beautiful websites.</p>
+        <a href="biodata.html" class="btn btn-primary">Read My Biodata</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section style="background: var(--bg-2);">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Skills</span></h2>
+      <p class="section-sub reveal">Tools and technologies I work with, and how confident I feel using them.</p>
+      <div class="grid grid-2">
+        <div class="reveal">
+          <div class="skill"><div class="skill-head"><span>Web Designing</span><span>60%</span></div><div class="bar"><i data-level="60"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>Video Editing</span><span>80%</span></div><div class="bar"><i data-level="80"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>Graphic Designing</span><span>70%</span></div><div class="bar"><i data-level="70"></i></div></div>
+        </div>
+        <div class="reveal">
+          <div class="skill"><div class="skill-head"><span>3D Animation</span><span>70%</span></div><div class="bar"><i data-level="70"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>Game Designing</span><span>60%</span></div><div class="bar"><i data-level="60"></i></div></div>
+          <div class="skill"><div class="skill-head"><span>Cybersecurity</span><span>70%</span></div><div class="bar"><i data-level="70"></i></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== What I do ===== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title reveal">What I <span class="gradient-text">Do</span></h2>
+      <p class="section-sub reveal">The areas I spend most of my time learning and creating in.</p>
+      <div class="grid grid-4">
+        <div class="card photo-card reveal"><img class="photo-bg" src="images/do-web.jpg" alt="" loading="lazy" width="900" height="1350"><span class="photo-shade" aria-hidden="true"></span><div class="photo-body"><h3>Web Development</h3><p>Building responsive websites with clean HTML, CSS and JavaScript.</p></div></div>
+        <div class="card photo-card reveal"><img class="photo-bg" src="images/do-ui.jpg" alt="" loading="lazy" width="900" height="1125"><span class="photo-shade" aria-hidden="true"></span><div class="photo-body"><h3>UI Design</h3><p>Designing layouts, colour schemes and interfaces that are easy to use.</p></div></div>
+        <div class="card photo-card reveal"><img class="photo-bg" src="images/do-media.jpg" alt="" loading="lazy" width="900" height="1350"><span class="photo-shade" aria-hidden="true"></span><div class="photo-body"><h3>Multimedia</h3><p>Editing photos and videos to tell stories in a creative way.</p></div></div>
+        <div class="card photo-card reveal"><img class="photo-bg" src="images/do-solve.jpg" alt="" loading="lazy" width="900" height="1349"><span class="photo-shade" aria-hidden="true"></span><div class="photo-body"><h3>Problem Solving</h3><p>Breaking problems into small steps and enjoying the debugging process.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Interests: Interest Slingshot game ===== -->
+  <section style="background: var(--bg-2);">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="gradient-text">Interests</span></h2>
+      <p class="section-sub reveal">Play to find out! Each coloured block in the towers is one of my interests. Knock it over with the slingshot to unlock a fact about me.</p>
+      <div class="game reveal">
+        <div class="game-hud">
+          <div><span>Score</span> <b id="score">0</b></div>
+          <div><span>Interests</span> <b id="found">0/8</b></div>
+          <div><span>Shots</span> <b id="shots">●●●●●●</b></div>
+        </div>
+        <div class="game-stage" id="game-stage" tabindex="0" aria-label="Interest Slingshot game. Drag the ball back and release to fire. With the keyboard: up and down arrows aim, left and right arrows set power, Space fires.">
+          <canvas></canvas>
+          <div class="game-msg" id="game-msg">
+            <h3>Interest Slingshot</h3>
+            <p></p>
+            <button class="btn btn-primary" type="button">Start game</button>
+          </div>
+        </div>
+        <div class="game-fact" id="game-fact" aria-live="polite">
+          <span class="emoji"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0"/></svg></span><p>Knock a coloured block over to reveal one of my interests.</p>
+        </div>
+        <div class="unlocked" id="unlocked" aria-label="Interests unlocked"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Stats ===== -->
+  <section>
+    <div class="container stats reveal">
+      <div class="stat"><b class="gradient-text" data-count="5">0</b><span>Projects Completed</span></div>
+      <div class="stat"><b class="gradient-text" data-count="3">0</b><span>Certificates</span></div>
+      <div class="stat"><b class="gradient-text" data-count="200" data-suffix="+">0</b><span>Hours of Designing &amp; Editing</span></div>
+      <div class="stat"><b class="gradient-text" data-count="100" data-suffix="%">0</b><span>Passion</span></div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container">
+      <div class="socials">
+        <a href="https://github.com/vimalcodehub" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1.1.9 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg></a>
+        <a href="https://www.linkedin.com/search/results/people/?keywords=Vimal%20Ramu" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
+        <a href="https://www.instagram.com/usrnmevimalwastaken/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-9.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg></a>
+        <a href="mailto:Vimalramu3@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/></svg></a>
+      </div>
+      <p>&copy; <span class="year"></span> Vimal Ramu · Personal Page Development Assignment</p>
+      <p class="credits">Card photos: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/lanyard.js?v=9"></script>
+  <!-- Matter.js physics engine (free, open source) powers the slingshot game -->
+  <script src="https://cdn.jsdelivr.net/npm/matter-js@0.19.0/build/matter.min.js"></script>
+  <script src="js/game.js?v=2"></script>
+</body>
+</html>
